@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bubble Sort vs Merge Sort Complexity Analyzer</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Bubble Sort vs Merge Sort Complexity Analyzer</h1>
+
+    <p class="subtitle">
+        Enter a sequence of numbers and compare Bubble Sort with Merge Sort
+    </p>
+
+    <input
+        type="text"
+        id="numbers"
+        placeholder="Example: 45,12,89,3,67,22,90,1">
+
+    <div class="buttons">
+
+        <button
+            class="compare-btn"
+            onclick="compareSorts()">
+            Compare Algorithms
+        </button>
+
+        <button
+            class="random-btn"
+            onclick="generateRandom()">
+            Generate Random Data
+        </button>
+
+    </div>
+
+    <div id="outputSection">
+
+    <div id="results"></div>
+
+    <canvas id="chart"></canvas>
+
+    <!-- Trace Section -->
+
+    <div class="trace-container">
+
+        <div class="trace-box">
+
+            <h3>Bubble Sort Trace</h3>
+
+            <div id="bubbleTrace"></div>
+
+        </div>
+
+        <div class="trace-box">
+
+            <h3>Merge Sort Trace</h3>
+
+            <div id="mergeTrace"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Time Complexity Table -->
+
+    <div class="section">
+
+        <h3>Time Complexity Comparison</h3>
+
+        <table>
+
+            <tr>
+                <th>Algorithm</th>
+                <th>Best Case</th>
+                <th>Average Case</th>
+                <th>Worst Case</th>
+                <th>Space Complexity</th>
+            </tr>
+
+            <tr>
+                <td>Bubble Sort</td>
+                <td>O(n)</td>
+                <td>O(n²)</td>
+                <td>O(n²)</td>
+                <td>O(1)</td>
+            </tr>
+
+            <tr>
+                <td>Merge Sort</td>
+                <td>O(n log n)</td>
+                <td>O(n log n)</td>
+                <td>O(n log n)</td>
+                <td>O(n)</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- Algorithm Description -->
+
+    <div class="section">
+
+        <h3>Algorithm Description</h3>
+
+        <p>
+            <strong>Bubble Sort:</strong>
+            Repeatedly compares adjacent elements and swaps them if they are in the wrong order.
+        </p>
+
+        <br>
+
+        <p>
+            <strong>Merge Sort:</strong>
+            Uses the Divide and Conquer technique by splitting the array into smaller parts and merging them in sorted order.
+        </p>
+
+    </div>
+
+    <!-- Conclusion -->
+
+    <div class="section">
+
+        <h3>Conclusion</h3>
+
+        <p>
+            Bubble Sort is easy to understand but inefficient for large datasets because of its O(n²) complexity.
+            Merge Sort is much faster and more efficient since it maintains O(n log n) performance in all cases.
+        </p>
+
+    </div>
+
+</div>
+
+    <footer>
+        Design and Analysis of Algorithms Project<br>
+        Bubble Sort vs Merge Sort Complexity Analyzer
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
